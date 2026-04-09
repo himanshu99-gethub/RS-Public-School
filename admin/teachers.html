@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manage Teachers - R.S. Public School Admin">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/x-icon" href="../images/logo.png">
+    <title>Manage Teachers - Admin Panel</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="admin-body">
+
+    <div class="admin-wrapper">
+        <!-- Sidebar -->
+        <aside class="admin-sidebar" id="sidebar">
+            <div class="sidebar-brand">
+                <h3>📚 R.S. Public School</h3>
+                <p>Admin Panel</p>
+            </div>
+            <a href="dashboard.html" class="nav-item">
+                <span class="icon">📊</span> Dashboard
+            </a>
+            <a href="teachers.html" class="nav-item active">
+                <span class="icon">👩‍🏫</span> Teachers
+            </a>
+            <a href="gallery.html" class="nav-item">
+                <span class="icon">📸</span> Gallery
+            </a>
+            <a href="../index.html" class="nav-item">
+                <span class="icon">🌐</span> View Website
+            </a>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="admin-main">
+            <div class="admin-header">
+                <h1>👩‍🏫 Manage Teachers</h1>
+                <button class="btn-logout" onclick="adminLogout()">Logout</button>
+            </div>
+
+            <div class="admin-card">
+                <div class="card-header">
+                    <h2>All Teachers</h2>
+                    <button class="btn-add" onclick="openAddTeacher()">+ Add Teacher</button>
+                </div>
+                <div style="overflow-x: auto;">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Photo</th>
+                                <th>Name</th>
+                                <th>Subject</th>
+                                <th>Qualification</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="teachersTableBody">
+                            <!-- Loaded by JS -->
+                        </tbody>
+                    </table>
+                </div>
+                <div class="no-data" id="noTeachers" style="display: none;">
+                    <div class="icon">👩‍🏫</div>
+                    <p>No teachers added yet. Click "Add Teacher" to get started.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Add/Edit Teacher Modal -->
+    <div class="modal-overlay" id="teacherModal">
+        <div class="modal">
+            <h2 id="teacherModalTitle">Add Teacher</h2>
+            <form id="teacherForm">
+                <input type="hidden" id="teacherId">
+                <div class="form-group">
+                    <label>Teacher Name *</label>
+                    <input type="text" id="teacherName" placeholder="Enter teacher name" required>
+                </div>
+                <div class="form-group">
+                    <label>Subject *</label>
+                    <input type="text" id="teacherSubject" placeholder="Enter subject" required>
+                </div>
+                <div class="form-group">
+                    <label>Qualification *</label>
+                    <input type="text" id="teacherQualification" placeholder="e.g., M.Sc., B.Ed." required>
+                </div>
+                <div class="form-group" style="display:flex;align-items:center;gap:10px;">
+                    <input type="checkbox" id="teacherSenior" style="width:18px;height:18px;">
+                    <label for="teacherSenior" style="margin:0;cursor:pointer;">Senior Teacher (Home Page पर दिखेगा)</label>
+                </div>
+                <div class="form-group">
+                    <label>Photo</label>
+                    <input type="file" id="teacherPhotoFile" accept="image/*">
+                    <div class="image-preview" id="teacherPhotoPreview" style="display:none;margin-top:10px;">
+                        <img src="" alt="Preview" id="teacherPhotoImg" style="max-width:150px;border-radius:8px;">
+                    </div>
+                    <input type="hidden" id="teacherPhotoURL">
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-cancel" onclick="closeTeacherModal()">Cancel</button>
+                    <button type="submit" class="btn btn-save">Save Teacher</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+    <script src="../js/firebase-config.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>

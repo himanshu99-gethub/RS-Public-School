@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="R.S. Public School Gallery - Photo gallery of school activities, events, facilities, and student life.">
+    <meta name="keywords" content="gallery, photos, events, activities, school facilities, R.S. Public School">
+    <meta name="author" content="R.S. Public School">
+    <meta property="og:title" content="Gallery - R.S. Public School">
+    <meta property="og:description" content="View our school activities, events, and campus life">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://rspublicschool.netlify.app/gallery.html">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+    <title>Gallery - R.S. Public School | School Photos & Events</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== Navbar ===== -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">
+                <div class="logo-icon"><img src="images/logo.png" alt="R.S. Public School Logo"></div>
+                <h1>R.S. PUBLIC SCHOOL <span>Chhibramau, Kannauj</span></h1>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="teachers.html">Teachers</a>
+                <a href="contact.html">Contact</a>
+                <a href="admin/login.html">Admin</a>
+                <a href="https://wa.me/919119625116?text=Hello%2C%20I%20want%20to%20take%20admission%20in%20R.S.%20Public%20School.%20Please%20share%20admission%20details." class="btn-admission" target="_blank" rel="noopener">📲 Apply Now</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== Page Header ===== -->
+    <section class="page-header">
+        <div class="container">
+            <h1>📸 School Gallery</h1>
+            <p>Capturing moments of learning, fun, and growth</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / Gallery
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Gallery Section ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="badge">Our Memories</span>
+                <h2>Photo Gallery</h2>
+                <p>A glimpse into the vibrant life at R.S. Public School</p>
+            </div>
+            <div class="gallery-filter-bar" id="galleryFilterBar">
+                <!-- Category filter buttons loaded by JS -->
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery images loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Lightbox ===== -->
+    <div class="lightbox" id="lightbox">
+        <button class="close-btn" aria-label="Close">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous">&#10094;</button>
+        <img src="" alt="Gallery Image">
+        <button class="lightbox-next" aria-label="Next">&#10095;</button>
+        <div class="lightbox-title" id="lightboxTitle"></div>
+    </div>
+
+    <!-- ===== Admission Banner ===== -->
+    <section class="admission-banner">
+        <div class="container">
+            <h2>🎓 Admissions Open for 2026-27</h2>
+            <p>Classes PG to 8 | Limited Seats Available</p>
+            <div class="buttons">
+                <a href="https://wa.me/919119625116?text=Hello%2C%20I%20want%20to%20take%20admission%20in%20R.S.%20Public%20School.%20Please%20share%20admission%20details." class="btn btn-whatsapp" target="_blank" rel="noopener">📱 WhatsApp Inquiry</a>
+                <a href="contact.html" class="btn btn-primary">📞 Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3>R.S. Public School</h3>
+                    <p>Providing quality education from PG to Class 8. Building strong foundations for a brighter future.</p>
+                    <div class="developer-credit">
+                        <img src="images/Himanshu.png" alt="Developer">
+                        <div>Developed by <strong>Ayush Dixit</strong><br>
+                        <a href="#" target="_blank" rel="noopener">👨‍💻 Portfolio</a></div>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="teachers.html">Teachers</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Facilities</h4>
+                    <a href="#">Computer Lab</a>
+                    <a href="#">Library</a>
+                    <a href="#">Science Lab</a>
+                    <a href="#">Playground</a>
+                    <a href="#">Transport</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <p>📍 R.S. Nagar Gusainpur, Kairda Road, Chhibramau, Kannauj</p>
+                    <p>📞 9415765116</p>
+                    <p>📞 9119625116</p>
+                    <p>📧 rspublicschoolkannauj@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 R.S. Public School. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/919119625116?text=Hello%2C%20I%20want%20to%20take%20admission%20in%20R.S.%20Public%20School.%20Please%20share%20admission%20details." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+    <!-- ===== Scroll to Top ===== -->
+    <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">↑</button>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+    <script src="js/firebase-config.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
